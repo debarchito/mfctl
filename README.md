@@ -1,8 +1,7 @@
 ## Status
 
-`mfctl` was forked from [mf-cli](https://github.com/nolight132/mf-cli). I'll be
-actively reverse-engineering the coms to implement more functionality from the
-official Minifuse Control Center as time goes.
+`mfctl` was forked from [mf-cli](https://github.com/nolight132/mf-cli) to mold
+it to my personal needs.
 
 ## Usage
 
